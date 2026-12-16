@@ -1,5 +1,9 @@
 # 🌾🥔 Rice & Potato Leaf Disease Diagnosis, Grad-CAM & Lesion Severity Estimator
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://crop-disease-inspector.streamlit.app/)
+
+🔗 **Live Web App:** **[https://crop-disease-inspector.streamlit.app](https://crop-disease-inspector.streamlit.app)**
+
 An explainable Deep Learning & Computer Vision web application built from a **Plant Pathology (M.S.)** perspective to diagnose foliar diseases in **Rice** and **Potato**, visualize model attention with **Grad-CAM**, quantify necrotic lesion severity (`%` leaf area affected), and deliver **BRRI & BARI-aligned** management recommendations.
 
 ## Visual Diagnosis Demos (Rice & Potato)
