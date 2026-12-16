@@ -2,7 +2,13 @@
 
 An explainable Deep Learning & Computer Vision web application built from a **Plant Pathology (M.S.)** perspective to diagnose foliar diseases in **Rice** and **Potato**, visualize model attention with **Grad-CAM**, quantify necrotic lesion severity (`%` leaf area affected), and deliver **BRRI & BARI-aligned** management recommendations.
 
-![App Output Demo](assets/demo_output.jpg)
+## Visual Diagnosis Demos (Rice & Potato)
+
+### 🌾 Rice Leaf Disease Diagnosis, Grad-CAM & Lesion Severity
+![Rice Output Demo](assets/demo_rice_output.jpg)
+
+### 🥔 Potato Leaf Disease Diagnosis, Grad-CAM & Lesion Severity
+![Potato Output Demo](assets/demo_output.jpg)
 
 ---
 
